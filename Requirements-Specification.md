@@ -1,1 +1,92 @@
 Describe, using detailed textual use cases, the tasks for using the application. For easier reference (such as in planning), number the use cases. This information will likely evolve and should be maintained up-to-date in your team wiki throughout the project.
+
+
+**Current Use Cases**
+***
+TEMPLATE
+
+Use Case Name : “”  
+Participating Actors :   
+Goal :   
+Trigger :   
+Precondition :   
+Postcondition :   
+
+Basic Flow:  
+Exceptions:  
+
+Qualities : Not available at this time.  
+Constraints   
+Includes :   
+Extends : Not available at this time.  
+Notes :   
+Open Issues : Not available at this time.
+
+***
+
+Use Case Name : “1) Patient Record Problem”
+
+***
+Participating Actors : Patient  
+Goal : Patient should be able to record a problem in the app.  
+Trigger : Patient hits a “Record Problem” Button.  
+Precondition : Patient has a problem, and knows the information they want to record.  
+Postcondition : On Success, a new problem should be listed with the problem the user recorded.
+
+Basic Flow:
+1)	System shows fields for user to include date, title, and brief description of problem.
+2)	User inputs a brief description, title
+3)	User selects a date. 
+4)	System saves the users record.
+
+Exceptions:
+2) If the brief description is not brief.
+2.1) System should display an error telling description is not brief. 
+2.2) User dismisses prompt and shortens description.
+
+3) If a date is not specified, the date should default to current date.
+
+Qualities : Not available at this time.  
+Constraints : Date should be a standard Iso8601 format. Brief description should be character length limited.  
+Includes : US 01.01.01, US 01.01.02, US 01.01.03  
+Extends : Not available at this time.  
+Notes :  
+Open Issues : Not available at this time.  
+***
+
+Use Case Name : “2) Select Problem and Edit”  
+***
+
+Participating Actors : Patient  
+Goal : Patient should see a list of their problems and interact with that list.   
+Trigger : Patient opens selects option to view problems.   
+Precondition : None  
+Postcondition : User can view, add to, and modify selected problem.  
+
+Basic Flow:  
+1) System displays the list of problems.  
+2) User can scroll through list, and select a select a problem.  
+3) System will show details of the problem.  
+4) User can edit details all details of a problem like date and description and title.  
+5) User can add (photos, locations, and comments) to an existing problem. 
+6) User can also delete the problem.   
+7) System will save any changes to a problem (Such as new data, or deletion).  
+
+Exceptions:  
+1) If there are no past problems  
+1.1) System will show user that there are no past problems.  
+
+4) If user edits data  
+4.1) System ensures that proper data types and specifications are kept (like exceptions 2 and 3 in Use Case 1)
+4.2) Return to step 4 with data intact.
+
+5) If the user enters data for a location or comment
+5.1) Both fields should be checked for proper data type, and character length. 
+5.2) return to 5   
+
+Qualities : Not available at this time.  
+Constraints   
+Includes : US 01.02.01, US 01.03.01, US 01.04.01   
+Extends :   
+Notes : Look at Use Case 1 exceptions for data constraints. User should only be able to add comments/location/photo to an existing problem (not during its creation).  
+Open Issues : Not available at this time.  
