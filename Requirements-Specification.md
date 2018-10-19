@@ -90,3 +90,34 @@ Includes : US 01.02.01, US 01.03.01, US 01.04.01
 Extends :   
 Notes : Look at Use Case 1 exceptions for data constraints. User should only be able to add comments/location/photo to an existing problem (not during its creation).  
 Open Issues : Not available at this time.  
+
+
+***
+Use Case Name : “3) User Creates a Problem Record” 
+***
+ 
+Participating Actors : Partient  
+Goal : Patient adds a record to a problem.  
+Trigger : Patient selects a problem.  
+Precondition : Patient knows which problem they want to add a record too.  
+Postcondition : System saves a record.  
+
+Basic Flow:  
+1) User selects option to add a record.  
+2) System prompts user for data such as geo-location, body location, title and comment.   
+3) User enters data for locations, title and comment.  
+4) System will optionally prompt for a photo.
+5) User can take a photo of the problem area if they please.
+6) System saves this information, and gives it a timestamp.   
+
+
+Exceptions:  
+3) If data for title and comment are empty or too long  
+3.1) Prompt user for non empty data below a character limit  
+3.2) Return to 2 with data intact.
+
+Constraints :    
+Includes : US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01
+Extends : Not available at this time.  
+Notes : On step 5, when user takes photo, there should be a guide on how to take the photo properly.   
+Open Issues : Not available at this time.
