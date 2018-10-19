@@ -47,7 +47,7 @@ Exceptions:
 3 ) If a date is not specified, the date should default to current date.  
 
 Qualities : Not available at this time.    
-Constraints : Date should be a standard Iso8601 format. Brief description should be character length limited.    
+Constraints : Date should be a standardized format. Brief description should be character length limited.    
 Includes : US 01.01.01, US 01.01.02, US 01.01.03    
 Extends : Not available at this time.    
 Notes :    
@@ -67,26 +67,33 @@ Basic Flow:
 1) System displays a list of problems.  
 2) User selects a problem to edit.    
 3) System will show details of the problem.  
-4) User selects option to edit problem.
-5) System prompts for all details of a problem like date and description and title. [Extension Point]  
-6) User changes the data they want to (title, date, or description)
-7) System will save any changes to a problem. 
+4) User selects option to edit problem. [Extension Point]
+5) System prompts for a title
+6) User inputs a title 
+7) System prompts for a description
+8) User inputs a description
+9) System prompts for date
+10) User selects a date
+11) System will save the problem with changes. 
 
 Exceptions:  
 1 ) If there are no past problems   
 1.1) System will show user that there are no past problems.   
 
-6 ) User selects to deletes problem.   
-6.1) System deletes the problem.   
+4 ) User selects option to delete problem.   
+4.1) System deletes the problem.   
 
-7 ) System Tries to save data   
-7.1) System ensures that date is proper format, and that title and description are not too long.    
-7.2) Return to step 6 with data intact.   
+6 ) Title is longer than 30 characters   
+6.1) System tells user that title is longer than 30 characters.  
+6.2) Return to step 5.   
 
+8 ) Description is longer than 300 characters.  
+8.1) System tells user that description is too long.  
+8.2) Return to step 7.   
 
 Qualities : Not available at this time.  
 Constraints   
-Includes : US 01.02.01, US 01.03.01, US 01.04.01   
+Includes : US 01.02.01, US 01.03.01, US 01.04.01, US 01.01.02, US 01.01.01, US 01.01.03   
 Extends :   
 Notes : This case should have the same constraints as Case 1
 Open Issues : Not available at this time.  
@@ -115,7 +122,7 @@ Exceptions:
 2.1) System tells user that photo is too large and prompts for another.  
 2.2) Return to 1  
 
-6 ) Comment is too long  
+6 ) Comment is longer than 300 characters. 
 6.1) System tells user that comment is too long  
 6.2) Return to 5  
 
