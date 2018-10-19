@@ -3,6 +3,8 @@
 
 
 Use Case Name : “1) Patient Record Problem”
+
+***
 Participating Actors : Patient
 Goal : Patient should be able to record a problem in the app.
 Trigger : Patient hits a “Record Problem” Button.
