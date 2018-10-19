@@ -145,8 +145,7 @@ Basic Flow:
 4) System will optionally prompt for a photo.
 5) User can take a photo of the problem area if they please.
 6) System saves this information, and gives it a timestamp.   
-
-
+ 
 Exceptions:  
 3) If data for title and comment are empty or too long  
 3.1) Prompt user for non empty data below a character limit  
