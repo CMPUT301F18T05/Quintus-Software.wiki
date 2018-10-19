@@ -73,15 +73,15 @@ Basic Flow:
 7) System will save any changes to a problem. 
 
 Exceptions:  
-1 ) If there are no past problems  
-1.1) System will show user that there are no past problems.  
+1 ) If there are no past problems   
+1.1) System will show user that there are no past problems.   
 
-6 ) User selects to deletes problem.  
-6.1) System deletes the problem.  
+6 ) User selects to deletes problem.   
+6.1) System deletes the problem.   
 
-7 ) System Tries to save data  
-7.1) System ensures that date is proper format, and that title and description are not too long.  
-7.2) Return to step 6 with data intact.  
+7 ) System Tries to save data   
+7.1) System ensures that date is proper format, and that title and description are not too long.    
+7.2) Return to step 6 with data intact.   
 
 
 Qualities : Not available at this time.  
@@ -91,12 +91,40 @@ Extends :
 Notes : This case should have the same constraints as Case 1
 Open Issues : Not available at this time.  
 
-5) If the user enters data for a location or comment  
-5.1) Both fields should be checked for proper data type, and character length.  
-5.2) return to 5   
+***
+Use Case Name : “2.1 Extension: Add Special Data”     
+***
 
-5) User can add (photos, locations, and comments) to an existing problem. 
-6) User can also delete the problem.   
+Participating Actors : Patient   
+Goal : Add special data (location, photo, and comments)   
+Trigger : Patient has selected a problem to edit   
+Precondition : Patient has location and photo ready to be added to problem.   
+Postcondition : Data is added to problem and saved in System  
+
+Basic Flow:    
+1) System prompts for photo.  
+2) User selects photo to be uploaded  
+3) System prompts for location.  
+4) User enters location  
+5) System prompts for comment  
+6) User enters comment.  
+7) System saves problem.  
+
+Exceptions:  
+2 ) Photo is too large  
+2.1) System tells user that photo is too large and prompts for another.  
+2.2) Return to 1  
+
+6 ) Comment is too long  
+6.1) System tells user that comment is too long  
+6.2) Return to 5  
+
+Qualities : Not available at this time.  
+Constraints   
+Includes :   
+Extends : Use Case “2”   
+Notes :   
+Open Issues : Not available at this time.  
 
 
 
