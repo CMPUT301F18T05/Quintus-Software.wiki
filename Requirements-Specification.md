@@ -192,7 +192,7 @@ Notes : Not available at this time.
 Open Issues : Not available at this time.
 
 ***
-Use Case Name : “4) Edit User Profile” 
+Use Case Name : “5) Edit User Profile” 
 ***
  
 Participating Actors : Patient  
