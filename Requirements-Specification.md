@@ -345,7 +345,7 @@ Notes : For now assuming that the user id entered will be a patient.
 Open Issues : Not available at this time.
 
 ***
-Use Case Name : “7) Searching” 
+Use Case Name : “8) Searching” 
 ***
  
 Participating Actors : Patient or Care Provider 
@@ -371,3 +371,4 @@ Includes : US 04.01.01, US 04.02.01, US 04.02.01
 Extends : Not available at this time.  
 Notes : Not available at this time.    
 Open Issues : Not available at this time.
+
