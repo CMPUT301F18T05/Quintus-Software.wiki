@@ -310,7 +310,7 @@ Exceptions:
 8.2) Return to 8.
 
 Constraints :    
-Includes : US 02.01.01, US 02.07.01, US 06.01.01, US 07.01.02, US 07.01.03, US 09.02.01, US 10.02.01, US 10.03.01,
+Includes : US 02.01.01, US 02.07.01, US 03.03.01, US 06.01.01, US 07.01.02, US 07.01.03, US 09.02.01, US 10.02.01, US 10.03.01,
 Extends : Not available at this time.  
 Notes : Not available at this time.    
 Open Issues : Not available at this time.
@@ -342,4 +342,32 @@ Constraints :
 Includes : US 07.01.01
 Extends : Not available at this time.  
 Notes : For now assuming that the user id entered will be a patient.    
+Open Issues : Not available at this time.
+
+***
+Use Case Name : “7) Searching” 
+***
+ 
+Participating Actors : Patient or Care Provider 
+Goal : allow user to search for all problems or records with given keywords.  
+Trigger : User clicks the search button.  
+Precondition : User needs to know the keywords to search for.  
+Postcondition : System displays the list of all problems or records related to the given keywords.  
+
+Basic Flow:  
+1) User selects the search box.  
+2) System prompts the user for search keywords.   
+3) User enters the keywords and clicks search icon.
+4) System finds for all problems or record that contain all keywords.
+5) System finds for all problems or records that are near a particular Geo-location or body-location.
+6) System displays all find result.
+
+Exceptions:
+6) if system does not find any result
+6.1) display the error message result not found
+
+Constraints :    
+Includes : US 04.01.01, US 04.02.01, US 04.02.01
+Extends : Not available at this time.  
+Notes : Not available at this time.    
 Open Issues : Not available at this time.
