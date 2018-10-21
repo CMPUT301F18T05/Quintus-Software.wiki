@@ -168,22 +168,23 @@ Open Issues : Not available at this time.
 Use Case Name : “4) Create User Profile” 
 ***
  
-Participating Actors : Patient  
-Goal : Patient creates a user profile.  
-Trigger : Patient clicks create new user profile button.  
-Precondition : Patient has phone number and email address.  
+Participating Actors : Patient and Care Provider 
+Goal : Patient or care provider creates a user profile.  
+Trigger : User clicks create new user profile button.  
+Precondition : User has contact information.  
 Postcondition : System creates a user profile with the data entered.  
 
 Basic Flow:  
 1) User selects option to create profile.  
-2) System prompts user for data such as user id, name, email address and phone number.   
-3) User enters data for user id, name, email address and phone number.  
-4) System creates a new user account with data entered.
+2) System prompts user for data such as user id, name, email address, phone number and role.   
+3) User enters data for user id, name, email address, phone number and role.
+4) User clicks the save button  
+4) System creates a new user account for specific role with data entered.
  
 Exceptions:  
-3) If user id is not unique or at least 8 characters long.
-3.1) Prompt user for unique and at least 8 characters long user id.
-3.2) Return to 2 with data intact.
+4) If user id is not unique or at least 8 characters long.
+4.1) Prompt user for unique and at least 8 characters long user id.
+4.2) Return to 2 with data intact.
 
 Constraints :    
 Includes : US 03.01.01, US 03.01.02, US 03.01.03
@@ -195,17 +196,18 @@ Open Issues : Not available at this time.
 Use Case Name : “5) Edit User Profile” 
 ***
  
-Participating Actors : Patient  
-Goal : Patient edits the contact information in user profile.  
-Trigger : Patient clicks view my profile button.  
-Precondition : Patient needs to know the new contact information.  
+Participating Actors : Patient and Care Provider 
+Goal : User edits the contact information in user profile.  
+Trigger : User clicks view my profile button.  
+Precondition : User needs to know the new contact information.  
 Postcondition : System updates the user profile with new contact information.  
 
 Basic Flow:  
 1) User selects option to view my profile.  
 2) System displays a new window with user id, name, current email address and phone number.   
-3) User modifies data for updated email address or/and  phone number.  
-4) System updates the profile of the user with the data entered.
+3) User modifies data for updated email address or/and  phone number.
+4) User clicks the save button
+4) System updates the profile of the user with the modified data.
  
 Exceptions:  Not available at this time.
 Constraints :    
