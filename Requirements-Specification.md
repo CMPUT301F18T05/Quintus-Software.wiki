@@ -149,6 +149,10 @@ Basic Flow:
 4) System adds photo to record, and saves it.   
 
 Exceptions:  
+2 ) Selected record has maximum ammount of possible photos.
+2.1) System tells user that they have reached maximum ammount of photoes, and may not add anymore.
+2.2) Return to 1
+
 4 ) Photo is larger than 65536 bytes.  
 4.1) System prompts user to retake photo  
 4.2) Return to 2  
