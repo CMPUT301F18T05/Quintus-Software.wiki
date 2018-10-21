@@ -162,6 +162,31 @@ Extends : Extends Use Case 2.
 Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
 Open Issues : Not available at this time.  
 
+***
+Use Case Name : “2.3 Patient Adds Geolocation to Record”  
+***
+
+Participating Actors : Patient  
+Goal : Patient Adds a geolocation to a record.  
+Trigger : Patient selects option to add a geolocation.  
+Precondition : Patient has selected a record for a problem that exists.  
+Postcondition : Patients selected record has a geolocation.
+Basic Flow:  
+1) User selects option to add geolocation.    
+2) System prompts user to select geolocation from a map.   
+3) User selects location on a map   
+4) System adds geolocation to record, and saves it.   
+
+Exceptions:  
+4 ) User has a previous geolocation for the record.    
+4.1) System tells the user that the old geolocation will be lost.  
+4.2) System saves new geolocation over old one.  
+4.3) Return to 1.   
+Qualities : Not available at this time.  
+Includes : US 02.06.01, US 09.01.01, 09.01.02, 09.03.01  
+Extends : Not available at this time.  
+Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
+Open Issues : Not available at this time.  
 
 
 
