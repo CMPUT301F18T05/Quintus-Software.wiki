@@ -183,7 +183,7 @@ Exceptions:
 4.2) System saves new geolocation over old one.  
 4.3) Return to 1.   
 Qualities : Not available at this time.  
-Includes : US 02.06.01, US 09.01.01, 09.01.02, 09.03.01  
+Includes : US 02.03.01, US 10.01.01  
 Extends : Not available at this time.  
 Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
 Open Issues : Not available at this time.  
