@@ -22,5 +22,7 @@ Problem
 
 **Body Location
 Patients can upload at least front and back body-location photos which copy of paper-doll-cut-out like images, so they may indicate where photo records were taken on their body.
+
+
 **License
 Using the Apache 2.0 license.
