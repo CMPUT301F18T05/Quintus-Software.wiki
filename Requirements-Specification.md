@@ -133,6 +133,32 @@ Extends : Use Case “2”
 Notes :   
 Open Issues : Not available at this time.  
 
+***
+Use Case Name : “2.2) Patient Adds Photo to Record Extends 2" 
+***
+ 
+Participating Actors : Patient  
+Goal : Patient Adds a photo to a record.  
+Trigger : Patient selects option to add a photo.  
+Precondition : Patient has a record for a problem that exists.  
+Postcondition : Patients selected record has a photo.  
+Basic Flow:  
+1) User selects option to add photo.    
+2) System prompts user to take photo.   
+3) User takes photo of the problem.   
+4) System adds photo to record, and saves it.   
+
+Exceptions:  
+4 ) Photo is larger than 65536 bytes.  
+4.1) System prompts user to retake photo  
+4.2) Return to 2  
+Qualities : Not available at this time.  
+Includes : US 02.06.01, US 09.01.01, 09.01.02, 09.03.01  
+Extends : Extends Use Case 2.    
+Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
+Open Issues : Not available at this time.  
+
+
 
 
 ***
@@ -244,3 +270,5 @@ Includes : US 07.01.01
 Extends : Not available at this time.  
 Notes : For now assuming that the user id entered will be a patient.    
 Open Issues : Not available at this time.
+
+
