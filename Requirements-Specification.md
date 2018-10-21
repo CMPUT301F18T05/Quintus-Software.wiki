@@ -176,8 +176,8 @@ Postcondition : System creates a user profile with the data entered.
 
 Basic Flow:  
 1) User selects option to create profile.  
-2) System prompts user for data such as user id, email address and phone number.   
-3) User enters data for user id, email address and phone number.  
+2) System prompts user for data such as user id, name, email address and phone number.   
+3) User enters data for user id, name, email address and phone number.  
 4) System creates a new user account with data entered.
  
 Exceptions:  
@@ -197,13 +197,13 @@ Use Case Name : “5) Edit User Profile”
  
 Participating Actors : Patient  
 Goal : Patient edits the contact information in user profile.  
-Trigger : Patient clicks the edit profile button.  
+Trigger : Patient clicks view my profile button.  
 Precondition : Patient needs to know the new contact information.  
 Postcondition : System updates the user profile with new contact information.  
 
 Basic Flow:  
-1) User selects option to edit profile.  
-2) System displays a new window with user id, current email address and phone number.   
+1) User selects option to view my profile.  
+2) System displays a new window with user id, name, current email address and phone number.   
 3) User modifies data for updated email address or/and  phone number.  
 4) System updates the profile of the user with the data entered.
  
@@ -211,5 +211,5 @@ Exceptions:  Not available at this time.
 Constraints :    
 Includes : US 03.02.01
 Extends : Not available at this time.  
-Notes : user id should not be editable.    
+Notes : user id and name should not be editable.    
 Open Issues : Not available at this time.
