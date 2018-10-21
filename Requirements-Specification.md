@@ -93,7 +93,7 @@ Exceptions:
 
 Qualities : Not available at this time.  
 Constraints   
-Includes : US 01.02.01, US 01.03.01, US 01.04.01, US 01.01.02, US 01.01.01, US 01.01.03   
+Includes : US 01.02.01, US 01.03.01, US 01.04.01, US 01.01.02, US 01.01.01, US 01.01.03, US 01.05.01   
 Extends :   
 Notes : This case should have the same constraints as Case 1
 Open Issues : Not available at this time.  
