@@ -156,11 +156,10 @@ Exceptions:
 4 ) Photo is larger than 65536 bytes.  
 4.1) System prompts user to retake photo  
 4.2) Return to 2  
-
 Qualities : Not available at this time.  
-Includes : US 02.06.01, US 02.09.1, US 09.01.01, 09.01.02, 09.03.01  
+Includes : US 02.06.01, US 09.01.01, 09.01.02, 09.03.01  
 Extends : Extends Use Case 2.    
-Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records. (Might not be able to enforce this, but can be suggested). 
+Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
 Open Issues : Not available at this time.  
 
 ***
@@ -189,43 +188,6 @@ Extends : Not available at this time.
 Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
 Open Issues : Not available at this time.  
 
-***
-Use Case Name : “2.4 Patient Adds Body Location to Record” 
-***
- 
-Participating Actors : Patient  
-Goal : Patient Adds a geolocation to a record.  
-Trigger : Patient selects option to add a geolocation to a record..  
-Precondition : Patient has selected a record for a problem that exists.  
-Postcondition : Patients selected record has a geolocation.   
-Basic Flow:   
-1.	User selects option to add body location to record.  
-2.	System prompts user to take image of front body location.     
-3.	User takes a photo of the front body location.   
-4.	System prompts user to mark on body location photo, where the problem is.     
-5.	User marks body location photo to indicate problem area.   
-6.	System displays marked photo and prompts user to input if photo is correct.  
-7.	User indicates if marked photo is correct.  
-8.	System prompts user to take image of back body location.     
-9.	User takes a photo of the back body location.   
-10.	System prompts user to mark on body location photo, where the problem is.     
-11.	User marks body location photo to indicate problem area.   
-12.	System displays marked photo and prompts user to input if photo is correct.  
-13.	User indicates if marked photo is correct.  
-14.	System saves body location image to the record.  
-Exceptions:  
-10 ) User indicates that photo is incorrect.  
-10.1) Return to 2  
-
-7 ) User indicates that photo is incorrect (either bad photo or marking).  
-7.1) Return to 2.      
-13 ) User indicates that photo is incorrect (either bad photo or marking).  
-13.1) Return to 8.      
-14 ) System is offline when system saves image.
-14.1) System should save images to local device, and try to upload again later.
-
-Qualities : Not available at this time.  
-Includes : US 02.04.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01, US 08.01.01  
 
 
 ***
@@ -348,7 +310,7 @@ Exceptions:
 8.2) Return to 8.
 
 Constraints :    
-Includes : US 02.01.01, US 02.07.01, US 06.01.01, US 07.01.02, US 07.01.03, US 09.02.01, US 10.02.01, US 10.03.01,
+Includes : US 02.01.01, US 02.07.01, US 03.03.01, US 06.01.01, US 07.01.02, US 07.01.03, US 09.02.01, US 10.02.01, US 10.03.01,
 Extends : Not available at this time.  
 Notes : Not available at this time.    
 Open Issues : Not available at this time.
@@ -381,3 +343,63 @@ Includes : US 07.01.01
 Extends : Not available at this time.  
 Notes : For now assuming that the user id entered will be a patient.    
 Open Issues : Not available at this time.
+
+***
+Use Case Name : “7) Searching” 
+***
+ 
+Participating Actors : Patient or Care Provider 
+Goal : allow user to search for all problems or records with given keywords.  
+Trigger : User clicks the search button.  
+Precondition : User needs to know the keywords to search for.  
+Postcondition : System displays the list of all problems or records related to the given keywords.  
+
+Basic Flow:  
+1) User selects the search box.  
+2) System prompts the user for search keywords.   
+3) User enters the keywords and clicks search icon.
+4) System finds for all problems or record that contain all keywords.
+5) System finds for all problems or records that are near a particular Geo-location or body-location.
+6) System displays all find result.
+
+Exceptions:
+6) if system does not find any result
+6.1) display the error message result not found
+
+Constraints :    
+Includes : US 04.01.01, US 04.02.01, US 04.02.01
+Extends : Not available at this time.  
+Notes : Not available at this time.    
+Open Issues : Not available at this time.
+
+
+***
+Use Case Name : “8 System Checks for Connectivity”
+***
+
+Participating Actors : System   
+Goal : System completes any saving tasks when system goes back online.   
+Trigger : System goes offline   
+Precondition : System has files to save.     
+Postcondition : Any remaining save options are saved. 
+ 
+Basic Flow:  
+1) System goes offline.  
+2) System saves changes to local file, to be uploaded later.  
+3) System checks if there is connectivity.  
+4) System saves any pending files to the server.  
+5) System checks that server has received the changes, and properly saved them.  
+6) System wipes data in local file.  
+
+Exceptions:  
+3 ) System is still offline  
+3.1) Return to 3  
+5 ) System does not receive check.  
+5.1) Return to 4.  
+  
+Qualities : Not available at this time.  
+Constraints :   
+Includes :   
+Extends : Not available at this time.  
+Notes : Idea is that if some file(s) has not been saved before the app goes offline, the app keeps checking for the system to be online again before trying to save the changes.  
+Open Issues : Not available at this time.  
