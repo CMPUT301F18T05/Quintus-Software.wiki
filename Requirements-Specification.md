@@ -215,3 +215,32 @@ Includes : US 03.02.01
 Extends : Not available at this time.  
 Notes : user id and name should not be editable.    
 Open Issues : Not available at this time.
+
+***
+Use Case Name : “6) Adding Patient” 
+***
+ 
+Participating Actors : Care Provider 
+Goal : Add a patient to list of patients.  
+Trigger : User clicks add patient button.  
+Precondition : User needs to know the user id for patient.  
+Postcondition : System adds and updates the list of patients with new patient.  
+
+Basic Flow:  
+1) User selects option to add patient.  
+2) System prompts the user for user id.   
+3) User enters the user id.
+4) User clicks the add button
+5) System adds the patient to the list.
+6) System updates the view list of patients.
+ 
+Exceptions:
+4) if the user id is not valid or user id already in the list
+4.1) display the correct error message to the user
+4.2) Return to 2.
+
+Constraints :    
+Includes : US 07.01.01
+Extends : Not available at this time.  
+Notes : For now assuming that the user id entered will be a patient.    
+Open Issues : Not available at this time.
