@@ -345,7 +345,7 @@ Notes : For now assuming that the user id entered will be a patient.
 Open Issues : Not available at this time.
 
 ***
-Use Case Name : “8) Searching” 
+Use Case Name : “7) Searching” 
 ***
  
 Participating Actors : Patient or Care Provider 
@@ -371,3 +371,31 @@ Includes : US 04.01.01, US 04.02.01, US 04.02.01
 Extends : Not available at this time.  
 Notes : Not available at this time.    
 Open Issues : Not available at this time.
+
+***
+Use Case Name : “8) View Slideshow”  
+***
+
+Participating Actors : Patient  
+Goal : Patient sees a slideshow of pictures from a selected problem.  
+Trigger : Patient selects a problem  
+Precondition : Patient knows the problem they want to see, and that problem has pictures.  
+Postcondition : Patient views slideshow.  
+Basic Flow:  
+1) System shows data for the problem.   
+2) User selects option to see slideshow.   
+3) System shows user a slideshow of the pictures in the problem.  
+4) User taps anywhere to end slideshow   
+5) System exits slideshow.  
+
+Exceptions:  
+3 ) There are no picture to be shown.  
+3.1) System tells user that there are no pictures to be shown.  
+3.2) Return to 5.  
+
+Qualities : Not available at this time.  
+Constraints   
+Includes : US 02.10.01,  
+Extends : Not available at this time.  
+Notes :   
+Open Issues : Not available at this time.  
