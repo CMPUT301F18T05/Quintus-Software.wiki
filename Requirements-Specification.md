@@ -345,7 +345,7 @@ Notes : For now assuming that the user id entered will be a patient.
 Open Issues : Not available at this time.
 
 ***
-Use Case Name : “7) Searching” 
+Use Case Name : “8) Searching” 
 ***
  
 Participating Actors : Patient or Care Provider 
@@ -371,35 +371,3 @@ Includes : US 04.01.01, US 04.02.01, US 04.02.01
 Extends : Not available at this time.  
 Notes : Not available at this time.    
 Open Issues : Not available at this time.
-
-
-***
-Use Case Name : “8 System Checks for Connectivity”
-***
-
-Participating Actors : System   
-Goal : System completes any saving tasks when system goes back online.   
-Trigger : System goes offline   
-Precondition : System has files to save.     
-Postcondition : Any remaining save options are saved. 
- 
-Basic Flow:  
-1) System goes offline.  
-2) System saves changes to local file, to be uploaded later.  
-3) System checks if there is connectivity.  
-4) System saves any pending files to the server.  
-5) System checks that server has received the changes, and properly saved them.  
-6) System wipes data in local file.  
-
-Exceptions:  
-3 ) System is still offline  
-3.1) Return to 3  
-5 ) System does not receive check.  
-5.1) Return to 4.  
-  
-Qualities : Not available at this time.  
-Constraints :   
-Includes :   
-Extends : Not available at this time.  
-Notes : Idea is that if some file(s) has not been saved before the app goes offline, the app keeps checking for the system to be online again before trying to save the changes.  
-Open Issues : Not available at this time.  
