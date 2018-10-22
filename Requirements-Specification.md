@@ -308,22 +308,22 @@ Basic Flow:
 5) System adds the patient to the list.  
 6) System updates the view list of patients.
  
-Exceptions:
-4) if the user id is not valid or user id already in the list
-4.1) display the correct error message to the user
-4.2) Return to 2.
+Exceptions:  
+4 ) if the user id is not valid or user id already in the list  
+4.1) display the correct error message to the user  
+4.2) Return to 2.  
 
-Constraints :    
-Includes : US 07.01.01
-Extends : Not available at this time.  
+Constraints :     
+Includes : US 07.01.01  
+Extends : Not available at this time.   
 Notes : For now assuming that the user id entered will be a patient.    
-Open Issues : Not available at this time.
+Open Issues : Not available at this time.  
 
 ***
 Use Case Name : “7) Adding New Comment Records” 
 ***
  
-Participating Actors : Care Provider 
+Participating Actors : Care Provider  
 Goal :  Add comment records to selected patients problems.  
 Trigger : User clicks on a patient name for the list of patients.  
 Precondition : User needs to know the patient's name.  
@@ -345,23 +345,23 @@ Basic Flow:
 12) System adds the comment records for the selected patients problem.
  
 Exceptions:
-2) if the user clicks the button patient profile 
-2.1) display the contact information of the patient
-2.2) Return to 2.
+2 ) if the user clicks the button patient profile   
+2.1) display the contact information of the patient  
+2.2) Return to 2.  
 
-4) if the user clicks the button records map
-4.1) display new window with geo location for the record on a map
-4.2) Return to 3.
+4 ) if the user clicks the button records map  
+4.1) display new window with geo location for the record on a map  
+4.2) Return to 3.  
 
-8) if the user clicks on photos
-8.1) display all the attached photograph for the record
-8.2) Return to 8.
-
+8 ) if the user clicks on photos  
+8.1) display all the attached photograph for the record  
+8.2) Return to 8.  
+  
 Constraints :    
-Includes : US 02.01.01, US 02.07.01, US 03.03.01, US 06.01.01, US 07.01.02, US 07.01.03, US 09.02.01, US 10.02.01, US 10.03.01,
-Extends : Not available at this time.  
+Includes : US 02.01.01, US 02.07.01, US 03.03.01, US 06.01.01, US 07.01.02, US 07.01.03, US 09.02.01, US 10.02.01, US 10.03.01,  
+Extends : Not available at this time.    
 Notes : Not available at this time.    
-Open Issues : Not available at this time.
+Open Issues : Not available at this time.  
 
 ***
 Use Case Name : “8) Searching” 
@@ -379,17 +379,17 @@ Basic Flow:
 3) User enters the keywords and clicks search icon.
 4) System finds for all problems or record that contain all keywords.
 5) System finds for all problems or records that are near a particular Geo-location or body-location.
-6) System displays all find result.
+6) System displays all find result.  
 
 Exceptions:
-6) if system does not find any result
-6.1) display the error message result not found
+6  ) if system does not find any result  
+6.1) display the error message result not found  
 
-Constraints :    
-Includes : US 04.01.01, US 04.02.01, US 04.02.01
-Extends : Not available at this time.  
-Notes : Not available at this time.    
-Open Issues : Not available at this time.
+Constraints :     
+Includes : US 04.01.01, US 04.02.01, US 04.02.01  
+Extends : Not available at this time.    
+Notes : Not available at this time.      
+Open Issues : Not available at this time.  
 
 ***
 Use Case Name : “9) View Slideshow”  
@@ -414,34 +414,34 @@ Constraints
 Includes : US 02.10.01,  
 Extends : Not available at this time.  
 Notes :   
-Open Issues : Not available at this time.
+Open Issues : Not available at this time.  
 ***
 Use Case Name : “10) System Checks for Connectivity”
 ***
 
-Participating Actors : System
-Goal : System completes any saving tasks when system goes back online.
-Trigger : System goes offline 
-Precondition : System has files to save.   
-Postcondition : Any remaining save options are saved.
-Basic Flow:
-1) System goes offline.
-2) System saves changes to local file, to be uploaded later.
-3) System checks if there is connectivity.
-4) System saves any pending files to the server.
-5) System checks that server has received the changes, and properly saved them.
-6) System wipes data in local file.
+Participating Actors : System  
+Goal : System completes any saving tasks when system goes back online.  
+Trigger : System goes offline   
+Precondition : System has files to save.     
+Postcondition : Any remaining save options are saved.  
+Basic Flow:  
+1) System goes offline.  
+2) System saves changes to local file, to be uploaded later.  
+3) System checks if there is connectivity.  
+4) System saves any pending files to the server.  
+5) System checks that server has received the changes, and properly saved them.  
+6) System wipes data in local file.  
 
-Exceptions:
-3 ) System is still offline
-3.1) Return to 3
-5 ) System does not receive check.
-5.1) Return to 4.
+Exceptions:  
+3 ) System is still offline  
+3.1) Return to 3  
+5 ) System does not receive check.  
+5.1) Return to 4.  
 
-Qualities : Not available at this time.
-Constraints : 
-Includes : US 08.01.01
-Extends : Use Cases 1,2,3,4,5,6,7
-Notes : Idea is that if some file(s) has not been saved before the app goes offline, the app keeps checking for the system to be online again before trying to save the changes.
-Open Issues : Not available at this time.
+Qualities : Not available at this time.  
+Constraints :   
+Includes : US 08.01.01  
+Extends : Use Cases 1,2,3,4,5,6,7  
+Notes : Idea is that if some file(s) has not been saved before the app goes offline, the app keeps checking for the system to be online again before trying to save the changes.  
+Open Issues : Not available at this time.  
 
