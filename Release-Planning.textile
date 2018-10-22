@@ -1,5 +1,6 @@
 Project Part 4 -- Half-Way Prototype
 We will finish all patients view at part 4 and finish the care provider view and searching goal at part 5.
+We may start at 30th.Oct.2018. The dates of our planning are temporary ，we may change the dates to make sure everyone can join it.
 
 !https://github.com/CMPUT301F18T05/Quintus-Software/blob/master/doc/Planning/Plan1.png!
 !https://github.com/CMPUT301F18T05/Quintus-Software/blob/master/doc/Planning/Plan2.png!
