@@ -1,10 +1,8 @@
-Describe, using detailed textual use cases, the tasks for using the application. For easier reference (such as in planning), number the use cases. This information will likely evolve and should be maintained up-to-date in your team wiki throughout the project.
-
+**This information will likely evolve and will be maintained throughout the project.**
 
 **Current Use Cases**
 ***
 TEMPLATE
-
 Use Case Name : “”  
 Participating Actors :   
 Goal :   
@@ -21,10 +19,90 @@ Includes :
 Extends : Not available at this time.  
 Notes :   
 Open Issues : Not available at this time.
+***
+
+***
+Use Case Name : “0) Login” 
+***
+ 
+Participating Actors : Patient and Care Provider 
+Goal : User logins to the app.  
+Trigger : User clicks login button.  
+Precondition : User needs to have user id.  
+Postcondition : On success, System opens the welcome screen for the role selected.  
+
+Basic Flow:  
+1) User selects option to login.  
+2) System prompts the user for user id and role.   
+3) User enters user id, selects the role and clicks login.
+4) System displays the welcome screen for selected role
+ 
+Exceptions:  
+3) if user id does not exist or if the correct role is not selcted
+3.1) System displays message with corresponding one or both errors
+3.2) Return to main page
+
+Constraints : Not available at this time.   
+Includes : Not available at this time.
+Extends : Not available at this time.  
+Notes : User id and name should not be editable.    
+Open Issues : Not available at this time.
+
+***
+Use Case Name : “1) Create User Profile” 
+***
+ 
+Participating Actors : Patient and Care Provider 
+Goal : Patient or care provider creates a user profile.  
+Trigger : User clicks create new user profile button.  
+Precondition : User has contact information.  
+Postcondition : System creates a user profile with the data entered.  
+
+Basic Flow:  
+1) User selects option to create profile.  
+2) System prompts user for data such as user id, name, email address, phone number and role.   
+3) User enters data for user id, name, email address, phone number and role.
+4) User clicks the save button  
+5) System creates a new user account for specific role with data entered.
+ 
+Exceptions:  
+4) If user id is not unique or at least 8 characters long.
+4.1) Prompt user for unique and at least 8 characters long user id.
+4.2) Return to 2 with data intact.
+
+Constraints :    
+Includes : US 03.01.01, US 03.01.02, US 03.01.03
+Extends : Not available at this time.  
+Notes : Not available at this time.    
+Open Issues : Not available at this time.
+
+***
+Use Case Name : “2) Edit User Profile” 
+***
+ 
+Participating Actors : Patient and Care Provider 
+Goal : User edits the contact information in user profile.  
+Trigger : User clicks view my profile button.  
+Precondition : User needs to know the new contact information.  
+Postcondition : System updates the user profile with new contact information.  
+
+Basic Flow:  
+1) User selects option to view my profile.  
+2) System displays a new window with user id, name, current email address and phone number.   
+3) User modifies data for updated email address or/and  phone number.
+4) User clicks the save button
+5) System updates the profile of the user with the modified data.
+ 
+Exceptions:  Not available at this time.
+Constraints :    
+Includes : US 03.02.01
+Extends : Not available at this time.  
+Notes : User id and name should not be editable.    
+Open Issues : Not available at this time.
 
 ***
 
-Use Case Name : “1) Patient Record Problem”
+Use Case Name : “3) Patient Record Problem”
 
 ***
 Participating Actors : Patient  
@@ -54,7 +132,7 @@ Notes :
 Open Issues : Not available at this time.  
 ***
 
-Use Case Name : “2) Select Problem and Edit”  
+Use Case Name : “4) Select Problem and Edit”  
 ***
 
 Participating Actors : Patient  
@@ -99,7 +177,7 @@ Notes : This case should have the same constraints as Case 1
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “2.1 Extension: Add Special Data”     
+Use Case Name : “4.1 Extension: Add Special Data”     
 ***
 
 Participating Actors : Patient   
@@ -129,12 +207,12 @@ Exceptions:
 Qualities : Not available at this time.  
 Constraints   
 Includes :   
-Extends : Use Case “2”   
+Extends : Use Case “4”   
 Notes :   
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “2.2) Patient Adds Photo to Record Extends 2" 
+Use Case Name : “4.2) Patient Adds Photo to Record Extends 4" 
 ***
  
 Participating Actors : Patient  
@@ -158,12 +236,12 @@ Exceptions:
 4.2) Return to 2  
 Qualities : Not available at this time.  
 Includes : US 02.06.01, US 09.01.01, 09.01.02, 09.03.01  
-Extends : Extends Use Case 2.    
+Extends : Extends Use Case 4.    
 Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “2.3 Patient Adds Geolocation to Record”  
+Use Case Name : “4.3 Patient Adds Geolocation to Record”  
 ***
 
 Participating Actors : Patient  
@@ -189,7 +267,7 @@ Notes : Patient should have a suggestion to take photos of the same area/ angle 
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “2.4 Patient Adds Body Location to Record”  
+Use Case Name : “4.4 Patient Adds Body Location to Record”  
 ***
 
 Participating Actors : Patient  
@@ -211,7 +289,8 @@ Basic Flow:
 11.	User marks body location photo to indicate problem area.   
 12.	System displays marked photo and prompts user to input if photo is correct.  
 13.	User indicates if marked photo is correct.  
-14.	System saves body location image to the record.  
+14.	System saves body location image to the record.
+  
 Exceptions:  
 10 ) User indicates that photo is incorrect.  
 10.1) Return to 2  
@@ -228,7 +307,7 @@ Includes : US 02.04.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01, US 0
 
 
 ***
-Use Case Name : “3) User Creates a Problem Record” 
+Use Case Name : “5) User Creates a Problem Record” 
 ***
  
 Participating Actors : Patient  
@@ -257,59 +336,36 @@ Notes : On step 5, when user takes photo, there should be a guide on how to take
 Open Issues : Not available at this time.
 
 ***
-Use Case Name : “4) Create User Profile” 
+Use Case Name : “6) Adding Patient” 
 ***
  
-Participating Actors : Patient and Care Provider 
-Goal : Patient or care provider creates a user profile.  
-Trigger : User clicks create new user profile button.  
-Precondition : User has contact information.  
-Postcondition : System creates a user profile with the data entered.  
+Participating Actors : Care Provider 
+Goal : Add a patient to list of patients.  
+Trigger : User clicks add patient button.  
+Precondition : User needs to know the user id for patient.  
+Postcondition : System adds and updates the list of patients with new patient.  
 
 Basic Flow:  
-1) User selects option to create profile.  
-2) System prompts user for data such as user id, name, email address, phone number and role.   
-3) User enters data for user id, name, email address, phone number and role.
-4) User clicks the save button  
-5) System creates a new user account for specific role with data entered.
+1) User selects option to add patient.  
+2) System prompts the user for user id.   
+3) User enters the user id.
+4) User clicks the add button
+5) System adds the patient to the list.
+6) System updates the view list of patients.
  
-Exceptions:  
-4) If user id is not unique or at least 8 characters long.
-4.1) Prompt user for unique and at least 8 characters long user id.
-4.2) Return to 2 with data intact.
+Exceptions:
+4) if the user id is not valid or user id already in the list
+4.1) display the correct error message to the user
+4.2) Return to 2.
 
 Constraints :    
-Includes : US 03.01.01, US 03.01.02, US 03.01.03
+Includes : US 07.01.01
 Extends : Not available at this time.  
-Notes : Not available at this time.    
+Notes : For now assuming that the user id entered will be a patient.    
 Open Issues : Not available at this time.
 
 ***
-Use Case Name : “5) Edit User Profile” 
-***
- 
-Participating Actors : Patient and Care Provider 
-Goal : User edits the contact information in user profile.  
-Trigger : User clicks view my profile button.  
-Precondition : User needs to know the new contact information.  
-Postcondition : System updates the user profile with new contact information.  
-
-Basic Flow:  
-1) User selects option to view my profile.  
-2) System displays a new window with user id, name, current email address and phone number.   
-3) User modifies data for updated email address or/and  phone number.
-4) User clicks the save button
-5) System updates the profile of the user with the modified data.
- 
-Exceptions:  Not available at this time.
-Constraints :    
-Includes : US 03.02.01
-Extends : Not available at this time.  
-Notes : User id and name should not be editable.    
-Open Issues : Not available at this time.
-
-***
-Use Case Name : “6) Adding New Comment Records” 
+Use Case Name : “7) Adding New Comment Records” 
 ***
  
 Participating Actors : Care Provider 
@@ -350,35 +406,6 @@ Constraints :
 Includes : US 02.01.01, US 02.07.01, US 03.03.01, US 06.01.01, US 07.01.02, US 07.01.03, US 09.02.01, US 10.02.01, US 10.03.01,
 Extends : Not available at this time.  
 Notes : Not available at this time.    
-Open Issues : Not available at this time.
-
-***
-Use Case Name : “7) Adding Patient” 
-***
- 
-Participating Actors : Care Provider 
-Goal : Add a patient to list of patients.  
-Trigger : User clicks add patient button.  
-Precondition : User needs to know the user id for patient.  
-Postcondition : System adds and updates the list of patients with new patient.  
-
-Basic Flow:  
-1) User selects option to add patient.  
-2) System prompts the user for user id.   
-3) User enters the user id.
-4) User clicks the add button
-5) System adds the patient to the list.
-6) System updates the view list of patients.
- 
-Exceptions:
-4) if the user id is not valid or user id already in the list
-4.1) display the correct error message to the user
-4.2) Return to 2.
-
-Constraints :    
-Includes : US 07.01.01
-Extends : Not available at this time.  
-Notes : For now assuming that the user id entered will be a patient.    
 Open Issues : Not available at this time.
 
 ***
@@ -432,4 +459,4 @@ Constraints
 Includes : US 02.10.01,  
 Extends : Not available at this time.  
 Notes :   
-Open Issues : Not available at this time.  
+Open Issues : Not available at this time. 
