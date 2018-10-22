@@ -1,3 +1,4 @@
 Project Part 4 -- Half-Way Prototype
 We will finish all patients view at part 4 and for finish the care provider view and searching goal at part 5.
 
+!https://github.com/CMPUT301F18T05/Quintus-Software/blob/master/doc/Planning/Plan.png!
