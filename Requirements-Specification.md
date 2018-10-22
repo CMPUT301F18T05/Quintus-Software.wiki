@@ -188,6 +188,43 @@ Extends : Not available at this time.
 Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
 Open Issues : Not available at this time.  
 
+***
+Use Case Name : “2.4 Patient Adds Body Location to Record”  
+***
+
+Participating Actors : Patient  
+Goal : Patient Adds a geolocation to a record.  
+Trigger : Patient selects option to add a geolocation to a record..  
+Precondition : Patient has selected a record for a problem that exists.  
+Postcondition : Patients selected record has a geolocation.   
+Basic Flow:   
+1.	User selects option to add body location to record.  
+2.	System prompts user to take image of front body location.     
+3.	User takes a photo of the front body location.   
+4.	System prompts user to mark on body location photo, where the problem is.     
+5.	User marks body location photo to indicate problem area.   
+6.	System displays marked photo and prompts user to input if photo is correct.  
+7.	User indicates if marked photo is correct.  
+8.	System prompts user to take image of back body location.     
+9.	User takes a photo of the back body location.   
+10.	System prompts user to mark on body location photo, where the problem is.     
+11.	User marks body location photo to indicate problem area.   
+12.	System displays marked photo and prompts user to input if photo is correct.  
+13.	User indicates if marked photo is correct.  
+14.	System saves body location image to the record.  
+Exceptions:  
+10 ) User indicates that photo is incorrect.  
+10.1) Return to 2  
+
+7 ) User indicates that photo is incorrect (either bad photo or marking).  
+7.1) Return to 2.      
+13 ) User indicates that photo is incorrect (either bad photo or marking).  
+13.1) Return to 8.      
+14 ) System is offline when system saves image.
+14.1) System should save images to local device, and try to upload again later.
+
+Qualities : Not available at this time.  
+Includes : US 02.04.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01, US 08.01.01  
 
 
 ***
@@ -371,3 +408,28 @@ Includes : US 04.01.01, US 04.02.01, US 04.02.01
 Extends : Not available at this time.  
 Notes : Not available at this time.    
 Open Issues : Not available at this time.
+
+***
+Use Case Name : “9) View Slideshow”  
+***
+Participating Actors : Patient  
+Goal : Patient sees a slideshow of pictures from a selected problem.  
+Trigger : Patient selects a problem  
+Precondition : Patient knows the problem they want to see, and that problem has pictures.  
+Postcondition : Patient views slideshow.  
+Basic Flow:  
+1) System shows data for the problem.   
+2) User selects option to see slideshow.   
+3) System shows user a slideshow of the pictures in the problem.  
+4) User taps anywhere to end slideshow   
+5) System exits slideshow.  
+Exceptions:  
+3 ) There are no picture to be shown.  
+3.1) System tells user that there are no pictures to be shown.  
+3.2) Return to 5.  
+Qualities : Not available at this time.  
+Constraints   
+Includes : US 02.10.01,  
+Extends : Not available at this time.  
+Notes :   
+Open Issues : Not available at this time.  
