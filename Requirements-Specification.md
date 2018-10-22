@@ -3,134 +3,123 @@ This information will likely evolve and will be maintained throughout the projec
 ***
 **Current Use Cases**
 ***
-
-TEMPLATE
-
-Use Case Name : “”  
-Participating Actors :   
-Goal :   
-Trigger :   
-Precondition :   
-Postcondition :   
-
-Basic Flow:  
-Exceptions:  
-
-Qualities : Not available at this time.  
-Constraints   
-Includes :   
-Extends : Not available at this time.  
-Notes :   
-Open Issues : Not available at this time.
-
 ***
 Use Case Name : “0) Login” 
 ***
  
-Participating Actors : Patient and Care Provider 
+Participating Actors : Patient and Care Provider   
 Goal : User logins to the app.  
-Trigger : User clicks login button.  
-Precondition : User needs to have user id.  
-Postcondition : On success, System opens the welcome screen for the role selected.  
+Trigger : User clicks login button.    
+Precondition : User needs to have user id.    
+Postcondition : On success, System opens the welcome screen for the role selected.    
 
-Basic Flow:  
-1) User selects option to login.  
-2) System prompts the user for user id and role.   
-3) User enters user id, selects the role and clicks login.
-4) System displays the welcome screen for selected role
+Basic Flow:    
+1) User selects option to login.    
+2) System prompts the user for user id and role.     
+3) User enters user id, selects the role and clicks login.  
+4) System displays the welcome screen for selected role  
  
-Exceptions:  
-3) if user id does not exist or if the correct role is not selcted
-3.1) System displays message with corresponding one or both errors
-3.2) Return to main page
+Exceptions:    
+3) if user id does not exist or if the correct role is not selected  
+3.1) System displays message with corresponding one or both errors  
+3.2) Return to main page  
+
+4 ) System is offline  
+4.1) System should tell use that the system is offline.  
+4.1) Return to 2  
 
 Constraints : Not available at this time.   
-Includes : Not available at this time.
-Extends : Not available at this time.  
-Notes : User id and name should not be editable.    
-Open Issues : Not available at this time.
+Includes : Not available at this time.  
+Extends : Not available at this time.    
+Notes : User id and name should not be editable.      
+Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “1) Create User Profile” 
+Use Case Name : “1) Create User Profile”   
 ***
  
-Participating Actors : Patient and Care Provider 
-Goal : Patient or care provider creates a user profile.  
-Trigger : User clicks create new user profile button.  
-Precondition : User has contact information.  
-Postcondition : System creates a user profile with the data entered.  
+Participating Actors : Patient and Care Provider   
+Goal : Patient or care provider creates a user profile.    
+Trigger : User clicks create new user profile button.    
+Precondition : User has contact information.    
+Postcondition : System creates a user profile with the data entered.    
 
-Basic Flow:  
-1) User selects option to create profile.  
-2) System prompts user for data such as user id, name, email address, phone number and role.   
-3) User enters data for user id, name, email address, phone number and role.
+Basic Flow:    
+1) User selects option to create profile.    
+2) System prompts user for data such as user id, name, email address, phone number and role.     
+3) User enters data for user id, name, email address, phone number and role.  
+4) User clicks the save button    
+5) System creates a new user account for specific role with data entered.  
+ 
+Exceptions:    
+4) If user id is not unique or at least 8 characters long.  
+4.1) Prompt user for unique and at least 8 characters long user id.  
+4.2) Return to 2 with data intact.  
+
+Constraints :      
+Includes : US 03.01.01, US 03.01.02, US 03.01.03  
+Extends : Not available at this time.    
+Notes : Not available at this time.      
+Open Issues : Not available at this time.  
+
+***
+Use Case Name : “2) Edit User Profile”   
+***
+   
+Participating Actors : Patient and Care Provider   
+Goal : User edits the contact information in user profile.    
+Trigger : User clicks view my profile button.    
+Precondition : User needs to know the new contact information.    
+Postcondition : System updates the user profile with new contact information.    
+
+Basic Flow:    
+1) User selects option to view my profile.    
+2) System displays a new window with user id, name, current email address and phone number.     
+3) User modifies data for updated email address or/and  phone number.  
 4) User clicks the save button  
-5) System creates a new user account for specific role with data entered.
+5) System updates the profile of the user with the modified data.  
  
-Exceptions:  
-4) If user id is not unique or at least 8 characters long.
-4.1) Prompt user for unique and at least 8 characters long user id.
-4.2) Return to 2 with data intact.
-
-Constraints :    
-Includes : US 03.01.01, US 03.01.02, US 03.01.03
-Extends : Not available at this time.  
-Notes : Not available at this time.    
-Open Issues : Not available at this time.
-
-***
-Use Case Name : “2) Edit User Profile” 
-***
- 
-Participating Actors : Patient and Care Provider 
-Goal : User edits the contact information in user profile.  
-Trigger : User clicks view my profile button.  
-Precondition : User needs to know the new contact information.  
-Postcondition : System updates the user profile with new contact information.  
-
-Basic Flow:  
-1) User selects option to view my profile.  
-2) System displays a new window with user id, name, current email address and phone number.   
-3) User modifies data for updated email address or/and  phone number.
-4) User clicks the save button
-5) System updates the profile of the user with the modified data.
- 
-Exceptions:  Not available at this time.
-Constraints :    
-Includes : US 03.02.01
-Extends : Not available at this time.  
-Notes : User id and name should not be editable.    
-Open Issues : Not available at this time.
+Exceptions:  Not available at this time.  
+Constraints :      
+Includes : US 03.02.01  
+Extends : Not available at this time.    
+Notes : User id and name should not be editable.       
+Open Issues : Not available at this time.   
 
 ***
 
-Use Case Name : “3) Patient Record Problem”
+Use Case Name : “3) Patient Records Problem”  
 
 ***
-Participating Actors : Patient  
-Goal : Patient should be able to record a problem in the app.  
+Participating Actors : Patient    
+Goal : Patient should be able to record a problem in the app.    
 Trigger : Patient hits a “Record Problem” Button.  
 Precondition : Patient has a problem, and knows the information they want to record.  
 Postcondition : On Success, a new problem should be listed with the problem the user recorded.  
 
 Basic Flow:
-1)	System shows fields for user to include date, title, and brief description of problem.  
-2)	User inputs a brief description, title  
-3)	User selects a date.   
-4)	System saves the users record.  
+1) System prompts user to input title. 
+2) User inputs title. 
+3) System prompts user for brief description of problem.  
+4) User inputs a brief description.
+5) System prompts user to select a date.
+6) User selects a date.   
+7) System saves the users record.  
 
 Exceptions:  
-2 ) If the brief description is not brief.  
-2.1) System should display an error telling description is not brief.   
-2.2) User dismisses prompt and shortens description.  
+2 ) Title is longer than 30 characters.  
+2.1) System should tell user that title is longer than 30 characters.  
+2.2) Return to 1  
 
-3 ) If a date is not specified, the date should default to current date.  
+4 ) Description is longer than 300 characters.  
+4.1) System should display an error telling description is longer than 300 characters.   
+4.2) Return to 3    
 
 Qualities : Not available at this time.    
 Constraints : Date should be a standardized format. Brief description should be character length limited.    
 Includes : US 01.01.01, US 01.01.02, US 01.01.03    
 Extends : Not available at this time.    
-Notes :    
+Notes : For date selection, using Android calendar popup would mean that dates are formatted correctly.   
 Open Issues : Not available at this time.  
 ***
 
@@ -138,86 +127,79 @@ Use Case Name : “4) Select Problem and Edit”
 ***
 
 Participating Actors : Patient  
-Goal : Patient edits a selected problem from a list..   
-Trigger : Patient selects an option to view problems.   
+Goal : Patient edits a selected problem.   
+Trigger : Patient selects an option to edit a selected problem.   
 Precondition : User knows which problem they want to edit.  
 Postcondition : Modified problems is saved.  
 
 Basic Flow:  
-1) System displays a list of problems.  
-2) User selects a problem to edit.    
-3) System will show details of the problem.  
-4) User selects option to edit problem. [Extension Point]
-5) System prompts for a title
-6) User inputs a title 
-7) System prompts for a description
-8) User inputs a description
-9) System prompts for date
-10) User selects a date
-11) System will save the problem with changes. 
+1) System will show details of a selected problem.  
+2) User selects option to edit problem. 
+3) System prompts for a title
+4) User inputs a title 
+5) System prompts for a description
+6) User inputs a description
+7) System prompts for date
+8) User selects a date
+9) System will save the problem with changes. 
 
 Exceptions:  
-1 ) If there are no past problems   
-1.1) System will show user that there are no past problems.   
+1 ) User selects option to delete problem.   
+1.1) System deletes the problem.   
 
-4 ) User selects option to delete problem.   
-4.1) System deletes the problem.   
+4 ) Title is longer than 30 characters   
+4.1) System tells user that title is longer than 30 characters.  
+4.2) Return to step 3.   
 
-6 ) Title is longer than 30 characters   
-6.1) System tells user that title is longer than 30 characters.  
+6 ) Description is longer than 300 characters.  
+6.1) System tells user that description is too long.  
 6.2) Return to step 5.   
-
-8 ) Description is longer than 300 characters.  
-8.1) System tells user that description is too long.  
-8.2) Return to step 7.   
 
 Qualities : Not available at this time.  
 Constraints   
 Includes : US 01.02.01, US 01.03.01, US 01.04.01, US 01.01.02, US 01.01.01, US 01.01.03, US 01.05.01   
 Extends :   
-Notes : This case should have the same constraints as Case 1
+Notes : 
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “4.1 Extension: Add Special Data”     
-***
-
-Participating Actors : Patient   
-Goal : Add special data (location, photo, and comments)   
-Trigger : Patient has selected a problem to edit   
-Precondition : Patient has location and photo ready to be added to problem.   
-Postcondition : Data is added to problem and saved in System  
-
-Basic Flow:    
-1) System prompts for photo.  
-2) User selects photo to be uploaded  
-3) System prompts for location.  
-4) User enters location  
-5) System prompts for comment  
-6) User enters comment.  
-7) System saves problem.  
-
-Exceptions:  
-2 ) Photo is too large  
-2.1) System tells user that photo is too large and prompts for another.  
-2.2) Return to 1  
-
-6 ) Comment is longer than 300 characters. 
-6.1) System tells user that comment is too long  
-6.2) Return to 5  
-
-Qualities : Not available at this time.  
-Constraints   
-Includes :   
-Extends : Use Case “4”   
-Notes :   
-Open Issues : Not available at this time.  
-
-***
-Use Case Name : “4.2) Patient Adds Photo to Record Extends 4" 
+Use Case Name : “5) User Creates a Problem Record” 
 ***
  
 Participating Actors : Patient  
+Goal : Patient adds a record to a problem.  
+Trigger : Patient selects a problem.  
+Precondition : Patient knows which problem they want to add a record too.  
+Postcondition : System saves a record.  
+
+Basic Flow:    
+1) User selects option to add a record.    
+2) System prompts user for a title.  
+3) User inputs a title.  
+4) System prompts user for a description.  
+5) User inputs description.  
+6) System prompts for special data [Extension Point]  
+7) System saves this record to the problem.   
+ 
+Exceptions:    
+3 ) Title is longer than 30 characters.  
+3.1) System tells user that title is longer than 30 characters.    
+3.2) Return to 2.  
+5 ) Description is longer than 300 characters.  
+5.1) System tells user that description is longer than 300 characters.  
+5.2) Return to 4   
+
+Constraints :    
+Includes : US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01, US 01.01.02, US 01.02.03
+Extends : Not available at this time.  
+Notes : On step 5, when user takes photo, there should be a guide on how to take the photo properly. Record should also by time stamped by app as current time.  
+Open Issues : Not available at this time.
+
+***
+Use Case Name : “5.1) Patient Adds Photo to Record Extends 4"  
+***
+ 
+Participating Actors : Patient   
 Goal : Patient Adds a photo to a record.  
 Trigger : Patient selects option to add a photo.  
 Precondition : Patient has a record for a problem that exists.  
@@ -229,8 +211,8 @@ Basic Flow:
 4) System adds photo to record, and saves it.   
 
 Exceptions:  
-2 ) Selected record has maximum ammount of possible photos.
-2.1) System tells user that they have reached maximum ammount of photoes, and may not add anymore.
+2 ) Selected record has maximum amount of possible photos (10).  
+2.1) System tells user that they have reached maximum amount of photos, and may not add anymore.  
 2.2) Return to 1
 
 4 ) Photo is larger than 65536 bytes.  
@@ -238,12 +220,12 @@ Exceptions:
 4.2) Return to 2  
 Qualities : Not available at this time.  
 Includes : US 02.06.01, US 09.01.01, 09.01.02, 09.03.01  
-Extends : Extends Use Case 4.    
-Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
+Extends : Extends Use Case 5.    
+Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  (Could show user first image, so they know how to position camera).
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “4.3 Patient Adds Geolocation to Record”  
+Use Case Name : “5.2 Patient Adds Geolocation to Record”  
 ***
 
 Participating Actors : Patient  
@@ -264,12 +246,12 @@ Exceptions:
 4.3) Return to 1.   
 Qualities : Not available at this time.  
 Includes : US 02.03.01, US 10.01.01  
-Extends : Not available at this time.  
+Extends : Use Case 5  
 Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “4.4 Patient Adds Body Location to Record”  
+Use Case Name : “5.3 Patient Adds Body Location to Record”  
 ***
 
 Participating Actors : Patient  
@@ -291,7 +273,7 @@ Basic Flow:
 11.	User marks body location photo to indicate problem area.   
 12.	System displays marked photo and prompts user to input if photo is correct.  
 13.	User indicates if marked photo is correct.  
-14.	System saves body location image to the record.
+14.	System adds body location image to the record.
   
 Exceptions:  
 10 ) User indicates that photo is incorrect.  
@@ -299,43 +281,14 @@ Exceptions:
 
 7 ) User indicates that photo is incorrect (either bad photo or marking).  
 7.1) Return to 2.      
+
 13 ) User indicates that photo is incorrect (either bad photo or marking).  
 13.1) Return to 8.      
-14 ) System is offline when system saves image.
-14.1) System should save images to local device, and try to upload again later.
 
 Qualities : Not available at this time.  
 Includes : US 02.04.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01, US 08.01.01  
+Extends: Use Case 5
 
-
-***
-Use Case Name : “5) User Creates a Problem Record” 
-***
- 
-Participating Actors : Patient  
-Goal : Patient adds a record to a problem.  
-Trigger : Patient selects a problem.  
-Precondition : Patient knows which problem they want to add a record too.  
-Postcondition : System saves a record.  
-
-Basic Flow:  
-1) User selects option to add a record.  
-2) System prompts user for data such as geo-location, body location, title and comment.   
-3) User enters data for locations, title and comment.  
-4) System will optionally prompt for a photo.
-5) User can take a photo of the problem area if they please.
-6) System saves this information, and gives it a timestamp.   
- 
-Exceptions:  
-3) If data for title and comment are empty or too long  
-3.1) Prompt user for non empty data below a character limit  
-3.2) Return to 2 with data intact.
-
-Constraints :    
-Includes : US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01
-Extends : Not available at this time.  
-Notes : On step 5, when user takes photo, there should be a guide on how to take the photo properly.   
-Open Issues : Not available at this time.
 
 ***
 Use Case Name : “6) Adding Patient” 
@@ -352,7 +305,7 @@ Basic Flow:
 2) System prompts the user for user id.   
 3) User enters the user id.
 4) User clicks the add button
-5) System adds the patient to the list.
+5) System adds the patient to the list.  
 6) System updates the view list of patients.
  
 Exceptions:
@@ -461,4 +414,34 @@ Constraints
 Includes : US 02.10.01,  
 Extends : Not available at this time.  
 Notes :   
-Open Issues : Not available at this time. 
+Open Issues : Not available at this time.
+***
+Use Case Name : “10) System Checks for Connectivity”
+***
+
+Participating Actors : System
+Goal : System completes any saving tasks when system goes back online.
+Trigger : System goes offline 
+Precondition : System has files to save.   
+Postcondition : Any remaining save options are saved.
+Basic Flow:
+1) System goes offline.
+2) System saves changes to local file, to be uploaded later.
+3) System checks if there is connectivity.
+4) System saves any pending files to the server.
+5) System checks that server has received the changes, and properly saved them.
+6) System wipes data in local file.
+
+Exceptions:
+3 ) System is still offline
+3.1) Return to 3
+5 ) System does not receive check.
+5.1) Return to 4.
+
+Qualities : Not available at this time.
+Constraints : 
+Includes : US 08.01.01
+Extends : Use Cases 1,2,3,4,5,6,7
+Notes : Idea is that if some file(s) has not been saved before the app goes offline, the app keeps checking for the system to be online again before trying to save the changes.
+Open Issues : Not available at this time.
+
