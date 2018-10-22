@@ -1,24 +1,33 @@
 Glossary
 **User
-A person that is a patient and care provider who usesse Quintus-Software’s App for recording problems.
+A person is a patient or care provider who uses Quintus-Software’s App for recording problems.
 
 **Patient
-The users have has userid of the patient. They can sign up, login and logout. There has their contact information and they are allowed to browse, add, edit, view, and delete problems, records, photos geolocation and body location.
+A patient is a user who has a patient account. They can sign up, login and logout. There has their contact information and they are allowed to browse, add, edit, view, and delete problems, records, photos, geolocation and body location.
 
 **Care Provider
-The users who has userid of Care Provider. They can sign up, login, and logout. Modify Contact Information. Browse and Assign their patients. And the can browse and view their patients’ problems, records, photos, geolocation, and body location. They can add comments for them.
-Problem
+A care provider is a user who has a Care Provider account. They can sign up, login, and logout. Modify Contact Information. Browse and Assign their patients. In addition, they can browse and view their patients’ problems, records, photos, geolocation, and body location. They can add comments for them.
 
-**Record: 
+**Account
+A profile with a unique use rid and contact information (email address and a phone number)
 
+**Patient Account
+An account limited to doing the user stories related to patients.
 
-**Patient userid
+**Care Provider Account
+An account limited to doing the user stories related to care providers.
 
-**Care Provider userid
+**Medical Problem
+A potential issue for a patient, denoted with a title, date started, and a brief description.
+
+**Medical Problem Record
+Medical problem records are recordings of a patient medical problem. Records have a timestamp and can have a geo-location, a body location, a title and comment, and/or a photo.
 
 **Photo
+Recording the visual states of patients’ problem. 
 
 **Geolocation
+Estimating the real-world location of a user on map through GPS.
 
 **Body Location
 Patients can upload at least front and back body-location photos which copy of paper-doll-cut-out like images, so they may indicate where photo records were taken on their body.
