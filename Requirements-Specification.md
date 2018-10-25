@@ -1,8 +1,12 @@
 This information will likely evolve and will be maintained throughout the project.
 
 ***
-**Current Use Cases**
+"Wow" Factor 
+-add Notification system which reminds the user to upload pictures.
+-add in app settings for notification system which allows patients 
+ to choose if they want to get notified and in what duration (daily, weekly, custom(days))    
 ***
+**Current Use Cases**
 ***
 Use Case Name : “0) Login” 
 ***
