@@ -2,11 +2,16 @@ This information will likely evolve and will be maintained throughout the projec
 
 ***
 "Wow" Factor 
+
 -add Notification system which reminds the user to upload pictures for their specific problem.
+
 -add a button (remind me) in add problem view and edit problem view for patient which allows patients 
  to choose if they want to get reminded to upload photos for their problem (yes/no)
+
 -requirement user needs to specify the duration (daily, weekly, custom(days)) and the time during the day to be reminded. 
+
 -system should notify "Reminder- Do not forget to take photo for problem <title of problem>" 
+
 -system must notify at the specified time and duration.   
 ***
 
