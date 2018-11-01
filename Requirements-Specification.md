@@ -1,12 +1,14 @@
 This information will likely evolve and will be maintained throughout the project.
 
 ***
-"Wow" Factor 
+"Wow" Factor (extra feature not a requirement)
+
+**See Use Case with ID 15** 
 
 -add Notification system which reminds the user to upload pictures for their specific problem.
 
 -add a button (remind me) in add problem view and edit problem view for patient which allows patients 
- to choose if they want to get reminded to upload photos for their problem (yes/no)
+ to choose if they want to get reminded to upload photos for their problem.
 
 -requirement user needs to specify the duration (daily, weekly, custom(days)) and the time during the day to be reminded. 
 
@@ -492,3 +494,34 @@ Extends : All the Use Cases
 Notes : Idea is that if some file(s) has not been saved before the app goes offline, the app keeps checking for the system to be online again before trying to save the changes.  
 Open Issues : Not available at this time.  
 
+***
+Use Case Name : Remind Me
+
+Use Case ID : 15  
+***
+Participating Actors : Patient   
+Goal : Patient gets reminded to upload photo.  
+Trigger : Patient clicks the Remind Me button.  
+Precondition : Patient must know how often and when to be reminded.  
+Postcondition : System saves the selected reminder options and lets notify know (Use Case ID 16)
+
+Basic Flow:  
+1) User selects option to set reminder.    
+2) System prompts user to select how often to be reminded and when to be reminded.   
+3) User selects the time and duration. 
+4) User clicks save button.  
+5) System saves the selected time and duration.
+6) System creates the message for remind me notification
+7) system lets notify (Use Case with ID 16) know to notify with message, time, duration.
+
+Exceptions:  
+
+4) If user clicks cancel reminder button   
+4.1) System lets notify know to cancel the reminder   
+4.2) Return to 1
+  
+Qualities : Not available at this time.  
+Includes : Not available at this time.
+Extends : Use Case with ID 6.    
+Notes : Not available at this time.
+Open Issues : Not available at this time.
