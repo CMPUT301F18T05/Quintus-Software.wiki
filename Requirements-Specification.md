@@ -6,11 +6,12 @@ This information will likely evolve and will be maintained throughout the projec
 -add in app settings for notification system which allows patients 
  to choose if they want to get notified and in what duration (daily, weekly, custom(days))    
 ***
+
 **Current Use Cases**
 ***
-Use Case Name : “0) Login” 
+Use Case Name : Login 
+Use Case ID : 1
 ***
- 
 Participating Actors : Patient and Care Provider   
 Goal : User logins to the app.  
 Trigger : User clicks login button.    
@@ -39,9 +40,9 @@ Notes : User id and name should not be editable.
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “1) Create User Profile”   
+Use Case Name : Create User Profile
+Use Case ID : 2  
 ***
- 
 Participating Actors : Patient and Care Provider   
 Goal : Patient or care provider creates a user profile.    
 Trigger : User clicks create new user profile button.    
@@ -67,9 +68,9 @@ Notes : Not available at this time.
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “2) Edit User Profile”   
+Use Case Name : Edit User Profile
+Use Case ID : 3   
 ***
-   
 Participating Actors : Patient and Care Provider   
 Goal : User edits the contact information in user profile.    
 Trigger : User clicks view my profile button.    
@@ -91,9 +92,8 @@ Notes : User id and name should not be editable.
 Open Issues : Not available at this time.   
 
 ***
-
-Use Case Name : “3) Patient Records Problem”  
-
+Use Case Name : Patient Records Problem
+Use Case ID : 4  
 ***
 Participating Actors : Patient    
 Goal : Patient should be able to record a problem in the app.    
@@ -124,12 +124,12 @@ Constraints : Date should be a standardized format. Brief description should be 
 Includes : US 01.01.01, US 01.01.02, US 01.01.03    
 Extends : Not available at this time.    
 Notes : For date selection, using Android calendar popup would mean that dates are formatted correctly.   
-Open Issues : Not available at this time.  
+Open Issues : Not available at this time. 
+ 
 ***
-
-Use Case Name : “4) Select Problem and Edit”  
+Use Case Name : Select Problem and Edit 
+Use Case ID : 5 
 ***
-
 Participating Actors : Patient  
 Goal : Patient edits a selected problem.   
 Trigger : Patient selects an option to edit a selected problem.   
@@ -167,9 +167,9 @@ Notes :
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “5) User Creates a Problem Record” 
+Use Case Name : User Creates a Problem Record
+Use Case ID : 6 
 ***
- 
 Participating Actors : Patient  
 Goal : Patient adds a record to a problem.  
 Trigger : Patient selects a problem.  
@@ -200,9 +200,9 @@ Notes : On step 5, when user takes photo, there should be a guide on how to take
 Open Issues : Not available at this time.
 
 ***
-Use Case Name : “5.1) Patient Adds Photo to Record Extends 4"  
+Use Case Name : Patient Adds Photo to Record
+Use Case ID : 7  
 ***
- 
 Participating Actors : Patient   
 Goal : Patient Adds a photo to a record.  
 Trigger : Patient selects option to add a photo.  
@@ -224,14 +224,14 @@ Exceptions:
 4.2) Return to 2  
 Qualities : Not available at this time.  
 Includes : US 02.06.01, US 09.01.01, 09.01.02, 09.03.01  
-Extends : Extends Use Case 5.    
+Extends : Use Case with ID 6.    
 Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  (Could show user first image, so they know how to position camera).
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “5.2 Patient Adds Geolocation to Record”  
+Use Case Name : Patient Adds Geolocation to Record
+Use Case ID : 8  
 ***
-
 Participating Actors : Patient  
 Goal : Patient Adds a geolocation to a record.  
 Trigger : Patient selects option to add a geolocation.  
@@ -250,14 +250,14 @@ Exceptions:
 4.3) Return to 1.   
 Qualities : Not available at this time.  
 Includes : US 02.03.01, US 10.01.01  
-Extends : Use Case 5  
+Extends : Use Case with ID 6  
 Notes : Patient should have a suggestion to take photos of the same area/ angle as previous photos in previous records.  
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “5.3 Patient Adds Body Location to Record”  
+Use Case Name : Patient Adds Body Location to Record
+Use Case ID : 9
 ***
-
 Participating Actors : Patient  
 Goal : Patient Adds a geolocation to a record.  
 Trigger : Patient selects option to add a geolocation to a record..  
@@ -291,11 +291,11 @@ Exceptions:
 
 Qualities : Not available at this time.  
 Includes : US 02.04.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01, US 08.01.01  
-Extends: Use Case 5
-
+Extends: Use Case with ID 6
 
 ***
-Use Case Name : “6) Adding Patient” 
+Use Case Name : Adding Patient
+Use Case ID : 10
 ***
  
 Participating Actors : Care Provider 
@@ -324,7 +324,8 @@ Notes : For now assuming that the user id entered will be a patient.
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “7) Adding New Comment Records” 
+Use Case Name : Adding New Comment Records
+Use Case ID : 11
 ***
  
 Participating Actors : Care Provider  
@@ -368,9 +369,9 @@ Notes : Not available at this time.
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “8) Searching” 
-***
- 
+Use Case Name : Searching
+Use Case ID : 12
+**
 Participating Actors : Patient or Care Provider 
 Goal : allow user to search for all problems or records with given keywords.  
 Trigger : User clicks the search button.  
@@ -396,7 +397,8 @@ Notes : Not available at this time.
 Open Issues : Not available at this time.  
 
 ***
-Use Case Name : “9) View Slideshow”  
+Use Case Name : View Slideshow
+Use Case ID : 13  
 ***
 Participating Actors : Patient  
 Goal : Patient sees a slideshow of pictures from a selected problem.  
@@ -419,8 +421,10 @@ Includes : US 02.10.01,
 Extends : Not available at this time.  
 Notes :   
 Open Issues : Not available at this time.  
+
 ***
-Use Case Name : “10) System Checks for Connectivity”
+Use Case Name : System Checks for Connectivity
+Use Case ID : 14
 ***
 
 Participating Actors : System  
@@ -445,7 +449,7 @@ Exceptions:
 Qualities : Not available at this time.  
 Constraints :   
 Includes : US 08.01.01  
-Extends : Use Cases 1,2,3,4,5,6,7  
+Extends : All the Use Cases   
 Notes : Idea is that if some file(s) has not been saved before the app goes offline, the app keeps checking for the system to be online again before trying to save the changes.  
 Open Issues : Not available at this time.  
 
