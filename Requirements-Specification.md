@@ -525,3 +525,35 @@ Includes : Not available at this time.
 Extends : Use Case with ID 6.    
 Notes : Not available at this time.
 Open Issues : Not available at this time.
+
+***
+Use Case Name : Notify
+
+Use Case ID : 16
+***
+
+Participating Actors : System  
+Goal : System notify's the user at specified date and time.  
+Trigger : When user entered reminder options and selected save button (Use Case ID 15, basic flow 7).  
+Precondition : System has message, time and duration.     
+Postcondition : System notifies as per the specified time frequency.  
+
+Basic Flow:  
+1) System checks if it is time to notify.  
+2) Wait until yes then system notify's the user.  
+3) System updates the time as per duration. 
+
+Exceptions:  
+
+1) if time is already passed when first time set up.  
+1.1) skip to 3. 
+ 
+3) If updated correctly.
+5.1) Return to 1.  
+
+Qualities : Not available at this time.  
+Constraints :   
+Includes : Not available at this time.
+Extends : Use Case with ID 15   
+Notes : the app keeps checking for the time to notify and notify's and then updates the time.  
+Open Issues : Not Sure how to cancel the notification.  
