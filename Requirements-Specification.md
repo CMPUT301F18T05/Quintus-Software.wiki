@@ -9,7 +9,8 @@ This information will likely evolve and will be maintained throughout the projec
 
 **Current Use Cases**
 ***
-Use Case Name : Login 
+Use Case Name : Login
+
 Use Case ID : 1
 ***
 Participating Actors : Patient and Care Provider   
@@ -25,6 +26,7 @@ Basic Flow:
 4) System displays the welcome screen for selected role  
  
 Exceptions:    
+
 3) if user id does not exist or if the correct role is not selected  
 3.1) System displays message with corresponding one or both errors  
 3.2) Return to main page  
@@ -41,6 +43,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : Create User Profile
+
 Use Case ID : 2  
 ***
 Participating Actors : Patient and Care Provider   
@@ -56,7 +59,8 @@ Basic Flow:
 4) User clicks the save button    
 5) System creates a new user account for specific role with data entered.  
  
-Exceptions:    
+Exceptions:  
+  
 4) If user id is not unique or at least 8 characters long.  
 4.1) Prompt user for unique and at least 8 characters long user id.  
 4.2) Return to 2 with data intact.  
@@ -69,6 +73,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : Edit User Profile
+
 Use Case ID : 3   
 ***
 Participating Actors : Patient and Care Provider   
@@ -93,6 +98,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : Patient Records Problem
+
 Use Case ID : 4  
 ***
 Participating Actors : Patient    
@@ -111,6 +117,7 @@ Basic Flow:
 7) System saves the users record.  
 
 Exceptions:  
+
 2 ) Title is longer than 30 characters.  
 2.1) System should tell user that title is longer than 30 characters.  
 2.2) Return to 1  
@@ -128,6 +135,7 @@ Open Issues : Not available at this time.
  
 ***
 Use Case Name : Select Problem and Edit 
+
 Use Case ID : 5 
 ***
 Participating Actors : Patient  
@@ -148,6 +156,7 @@ Basic Flow:
 9) System will save the problem with changes. 
 
 Exceptions:  
+
 1 ) User selects option to delete problem.   
 1.1) System deletes the problem.   
 
@@ -168,6 +177,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : User Creates a Problem Record
+
 Use Case ID : 6 
 ***
 Participating Actors : Patient  
@@ -186,6 +196,7 @@ Basic Flow:
 7) System saves this record to the problem.   
  
 Exceptions:    
+
 3 ) Title is longer than 30 characters.  
 3.1) System tells user that title is longer than 30 characters.    
 3.2) Return to 2.  
@@ -201,6 +212,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : Patient Adds Photo to Record
+
 Use Case ID : 7  
 ***
 Participating Actors : Patient   
@@ -215,13 +227,15 @@ Basic Flow:
 4) System adds photo to record, and saves it.   
 
 Exceptions:  
+
 2 ) Selected record has maximum amount of possible photos (10).  
 2.1) System tells user that they have reached maximum amount of photos, and may not add anymore.  
 2.2) Return to 1
 
 4 ) Photo is larger than 65536 bytes.  
 4.1) System prompts user to retake photo  
-4.2) Return to 2  
+4.2) Return to 2
+  
 Qualities : Not available at this time.  
 Includes : US 02.06.01, US 09.01.01, 09.01.02, 09.03.01  
 Extends : Use Case with ID 6.    
@@ -230,6 +244,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : Patient Adds Geolocation to Record
+
 Use Case ID : 8  
 ***
 Participating Actors : Patient  
@@ -244,10 +259,12 @@ Basic Flow:
 4) System adds geolocation to record, and saves it.   
 
 Exceptions:  
+
 4 ) User has a previous geolocation for the record.    
 4.1) System tells the user that the old geolocation will be lost.  
 4.2) System saves new geolocation over old one.  
-4.3) Return to 1.   
+4.3) Return to 1.
+   
 Qualities : Not available at this time.  
 Includes : US 02.03.01, US 10.01.01  
 Extends : Use Case with ID 6  
@@ -256,6 +273,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : Patient Adds Body Location to Record
+
 Use Case ID : 9
 ***
 Participating Actors : Patient  
@@ -280,6 +298,7 @@ Basic Flow:
 14.	System adds body location image to the record.
   
 Exceptions:  
+
 10 ) User indicates that photo is incorrect.  
 10.1) Return to 2  
 
@@ -295,6 +314,7 @@ Extends: Use Case with ID 6
 
 ***
 Use Case Name : Adding Patient
+
 Use Case ID : 10
 ***
  
@@ -313,6 +333,7 @@ Basic Flow:
 6) System updates the view list of patients.
  
 Exceptions:  
+
 4 ) if the user id is not valid or user id already in the list  
 4.1) display the correct error message to the user  
 4.2) Return to 2.  
@@ -325,6 +346,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : Adding New Comment Records
+
 Use Case ID : 11
 ***
  
@@ -350,6 +372,7 @@ Basic Flow:
 12) System adds the comment records for the selected patients problem.
  
 Exceptions:
+
 2 ) if the user clicks the button patient profile   
 2.1) display the contact information of the patient  
 2.2) Return to 2.  
@@ -370,8 +393,9 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : Searching
+
 Use Case ID : 12
-**
+***
 Participating Actors : Patient or Care Provider 
 Goal : allow user to search for all problems or records with given keywords.  
 Trigger : User clicks the search button.  
@@ -387,7 +411,8 @@ Basic Flow:
 6) System displays all find result.  
 
 Exceptions:
-6  ) if system does not find any result  
+
+6) if system does not find any result  
 6.1) display the error message result not found  
 
 Constraints :     
@@ -398,6 +423,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : View Slideshow
+
 Use Case ID : 13  
 ***
 Participating Actors : Patient  
@@ -410,11 +436,14 @@ Basic Flow:
 2) User selects option to see slideshow.   
 3) System shows user a slideshow of the pictures in the problem.  
 4) User taps anywhere to end slideshow   
-5) System exits slideshow.  
+5) System exits slideshow.
+  
 Exceptions:  
+
 3 ) There are no picture to be shown.  
 3.1) System tells user that there are no pictures to be shown.  
-3.2) Return to 5.  
+3.2) Return to 5.
+  
 Qualities : Not available at this time.  
 Constraints   
 Includes : US 02.10.01,  
@@ -424,6 +453,7 @@ Open Issues : Not available at this time.
 
 ***
 Use Case Name : System Checks for Connectivity
+
 Use Case ID : 14
 ***
 
@@ -441,6 +471,7 @@ Basic Flow:
 6) System wipes data in local file.  
 
 Exceptions:  
+
 3 ) System is still offline  
 3.1) Return to 3  
 5 ) System does not receive check.  
