@@ -15,24 +15,24 @@ Patient
 Care-Provider
 Problem
 Record
-Profile
+Profile 
 
 UI Design:
 1.First screen: A picture of placeholder and two choices of login or sign up.
-2.Second screen: Login or Sign up
-3.User Profile: Patient and Care-provider (Contact information)
+2.Second screen: Login or Sign up (Use Case ID : 1)
+3.User Profile: Patient and Care-provider (Contact information) (Use Case ID : 2,3)
 4. My Doctors
-5. Add Problem
-6. Problem
-7. Add record and Record
+5. Add Problem 
+6. Problem 
+7. Addrecord and Record 
 
 Functions:
-1. Add problems: Us 01.01.01, Us 01.01.02, US 01.01.03
+1. Add problems: Us 01.01.01, Us 01.01.02, US 01.01.03 (Use Case ID : 5)
 2.View problems: US 01.02.01
 3.Edit problems: US 01.03.01
 4. Delete problem: US 01.04.01
-5. Add Record: US 01.05.01
-6. View records: US 2.01.01
+5. Add Record: US 01.05.01 (Use Case ID : 6)
+6. View records: US 2.01.01 (Use Case ID : 4)
 7. Edit record: US 08.01.01
 8. View records of a given problem: US 07.01.02, US 09.02.01
 
@@ -40,6 +40,7 @@ Functions:
 ***
 November 10 – November 20
 ***
+Riskier tasks:
 We will try to resolve some hard problems during a long time. We have Reading Week during this period so we can have much more time to communicate:
 1: Search
 2: Photo
@@ -52,41 +53,53 @@ UI Design:
 3.Bod-Location 
 4.FrontBackPhoto 
 5.Geo-location 
-6. KeywordSearch
+6.KeywordSearch
 
 Functions:
-1.Taking photo: US 02.06.01
+1.Taking photo: US 02.06.01 (Use Case ID : 7)
 2.Taking consistent photos: US 02.09.01
-3.Slideshow mode: US 02.10.01
+3.Slideshow mode: US 02.10.01 (Use Case ID : 13)
 4.Picking specific bod-location from a paper-cut doll: US 11.02.01, US 11.04.01
 5.Taking photo for a specific bod-location: US 11.03.01
-6.Searching records by using keyword: US 04.01.01
+6.Searching records by using keyword: US 04.01.01 (Use Case ID : 12)
 
 ***
-November 21 - November 25
+November 21 - November 28
 ***
+Riskier tasks
+1.Remind Me
+2.Notify
+3.Geo-location Searching
+4.Body-location Searching
+5. System Checks
 UI Design:
 1.Geo-location Searching
 2.Body-location Searching
+3.RemindMe
+4.System notify
 
 Functions:
-1.Searching records by geo-location: US 04.02.01
-2.Searching records by bod-location: US 04.02.01
+1.Searching records by geo-location: US 04.02.01 (Use Case ID : 8)
+2.Searching records by bod-location: US 04.02.01 (Use Case ID : 9)
+3.Patient gets reminded to upload photo: (Use Case ID : 15)
+4.System notify's the user at specified date and time: (Use Case ID : 16)
+5.System completes any saving tasks when system goes back online: US 08.01.01 (Use Case ID : 14)
 
 ***
-November 26- November 28
+November 28- December 01
 ***
 Finish the Care- Provider part. There are many same functions as Patients part, so we don’t repeat it. 
 
 UI Design:
 1.Care-Provider main page
 2.AddComment page
-
+3.Adding Patient
 Functions:
 1.View list of problems of a patient: US 07.01.01
-2.Add comment records to problem: US 07.01.03
+2.Add comment records to problem: US 07.01.03 (Use Case ID : 11)
+3. Care Provider add a patient to list of patients:  US 07.01.01 (Use Case ID : 10)
 
 ***
-November 28 – December 03
+December 02 – December 03
 ***
 Finish and check the whole project then submit it before the P5 Due.
