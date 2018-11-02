@@ -38,4 +38,5 @@ Using the Apache 2.0 license.
 
 
 Information Sources
-https://en.wikipedia.org/wiki/Geolocation
+https://www.gravitatedesign.com/blog/what-is-geolocation/
+https://en.oxforddictionaries.com/definition/patient
