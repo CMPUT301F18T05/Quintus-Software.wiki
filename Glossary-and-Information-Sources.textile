@@ -40,3 +40,5 @@ Using the Apache 2.0 license.
 Information Sources
 https://www.gravitatedesign.com/blog/what-is-geolocation/
 https://en.oxforddictionaries.com/definition/patient
+https://developer.android.com/studio/intro/
+https://help.github.com/articles/about-github-wikis/
