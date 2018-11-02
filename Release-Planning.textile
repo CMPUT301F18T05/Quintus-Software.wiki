@@ -76,7 +76,7 @@ Functions:
 ***
 November 21 - November 28
 ***
-Riskier tasks
+Riskier tasks:
 1.Geo-location Searching
 2.Body-location Searching
 3.Remind Me
