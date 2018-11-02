@@ -35,3 +35,7 @@ Patients can upload at least front and back body-location photos which copy of p
 
 **License
 Using the Apache 2.0 license.
+
+
+Information Sources
+https://en.wikipedia.org/wiki/Geolocation
