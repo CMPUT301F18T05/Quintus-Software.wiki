@@ -4,7 +4,7 @@ Here are all the layouts for the patient's usage(with labeled elements):
 ![](https://github.com/CMPUT301F18T05/Quintus-Software/blob/master/doc/User%20Interface/patient_ui_all.png?raw=true)
 
 Here is the storyboard sequence for the patient's usage:
-![](https://github.com/CMPUT301F18T05/Quintus-Software/blob/master/doc/User%20Interface/patient_ui_sequence.png?raw=true)
+![](https://github.com/CMPUT301F18T05/Quintus-Software/blob/master/doc/User%20Interface/patient_ui_sequence_new.png?raw=true)
 
 Here are all the layouts for the doctor's usage(with labeled elements):
 ![](https://github.com/CMPUT301F18T05/Quintus-Software/blob/master/doc/User%20Interface/doctor_ui_all.png?raw=true)
