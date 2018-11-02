@@ -112,11 +112,11 @@ Functions:
 ***
 December 02 – December 03
 ***
-Testing: Test everything steep by steep like the first testing of above, but this time we will include the whole project such as Patient's part and Care-Provide's part.
-*Testing: 
+*Testing: Test everything steep by steep like the first testing of above, but this time we will include the whole project such as Patient's part and Care-Provide's part.
          Creat a Care-Provide: "doctor"
          Add Patient: "Tom"
          Add Comment: "Good"
          View Patient: Contact information
          Search: enter keyword: "polio"
+
 Finish and check the whole project then submit it before the P5 Due.
