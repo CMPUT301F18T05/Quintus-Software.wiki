@@ -46,7 +46,17 @@ We will try to resolve some hard problems during a long time. We have Reading We
 2: Photo
 3: Geo-Location 
 4: Bod-location
-
+*Testing: Before the P4 Due, we will test the 'Patient' part. 
+For example: Create patient:"Tom"
+             Add problem :" polio"
+             Add record: "Can not walk"
+             Add Photo: "post one photo"
+             Edit problem: change "polio"
+             Edit record: change "Can not walk"
+             Search : enter keyword "polio"
+             View Photo: watch the animation of photo
+             Check location: bod-location and geo-location
+     
 UI Design:
 1.AddPhotos
 2.PhotoAnimation
@@ -61,16 +71,16 @@ Functions:
 3.Slideshow mode: US 02.10.01 (Use Case ID : 13)
 4.Picking specific bod-location from a paper-cut doll: US 11.02.01, US 11.04.01
 5.Taking photo for a specific bod-location: US 11.03.01
-6.Searching records by using keyword: US 04.01.01 (Use Case ID : 12)
+6.Searching records by using keyword: US 04.01.01, US 04.02.01, US 04.02.01 (Use Case ID : 12)
 
 ***
 November 21 - November 28
 ***
 Riskier tasks
-1.Remind Me
-2.Notify
-3.Geo-location Searching
-4.Body-location Searching
+1.Geo-location Searching
+2.Body-location Searching
+3.Remind Me
+4.Notify
 5. System Checks
 UI Design:
 1.Geo-location Searching
@@ -88,7 +98,7 @@ Functions:
 ***
 November 28- December 01
 ***
-Finish the Care- Provider part. There are many same functions as Patients part, so we don’t repeat it. 
+Finish the Care- Provider part. There are some same functions as Patients part, so we don’t repeat it. 
 
 UI Design:
 1.Care-Provider main page
@@ -102,4 +112,11 @@ Functions:
 ***
 December 02 – December 03
 ***
+Testing: Test everything steep by steep like the first testing of above, but this time we will include the whole project such as Patient's part and Care-Provide's part.
+*Testing: 
+         Creat a Care-Provide: "doctor"
+         Add Patient: "Tom"
+         Add Comment: "Good"
+         View Patient: Contact information
+         Search: enter keyword: "polio"
 Finish and check the whole project then submit it before the P5 Due.
