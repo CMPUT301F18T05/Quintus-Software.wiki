@@ -557,3 +557,30 @@ Includes : Not available at this time.
 Extends : Use Case with ID 15   
 Notes : the app keeps checking for the time to notify and notify's and then updates the time.  
 Open Issues : Not Sure how to cancel the notification.  
+
+***
+Use Case Name : Transfer
+
+Use Case ID : 17
+***
+
+Participating Actors : Patient or Care Provider  
+Goal : Patients or care providers can use the same profile on different device.  
+Trigger : When user selected transfer button on the login page and entered the transfer code.  
+Precondition : System has the profile exists, and a user must know the transfer code.     
+Postcondition : A user has a same profile on new device.
+
+Basic Flow:  
+1) 
+
+Exceptions:  
+
+1) 
+   
+
+Qualities : Not available at this time.  
+Constraints :   
+Includes : Not available at this time.
+Extends : 
+Notes : 
+Open Issues :  
