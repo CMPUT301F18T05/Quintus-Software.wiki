@@ -458,7 +458,7 @@ Qualities : Not available at this time.
 Constraints   
 Includes : US 02.10.01,  
 Extends : Not available at this time.  
-Notes :   
+Notes :   Not available at this time.
 Open Issues : Not available at this time.  
 
 ***
@@ -571,16 +571,18 @@ Precondition : System has the profile exists, and a user must know the transfer 
 Postcondition : A user has a same profile on new device.
 
 Basic Flow:  
-1) 
+1) User clicks transfer account button.
+2) Enter the transfer code and click the transfer button
+3) System updates profile to new device.
 
 Exceptions:  
 
-1) 
+3) Transfer code does not exist.
+3.1) Return to 2.
    
-
 Qualities : Not available at this time.  
-Constraints :   
-Includes : Not available at this time.
-Extends : 
-Notes : 
-Open Issues :  
+Constraints : 
+Includes : US 03.07.01
+Extends : Not available at this time.
+Notes : Not available at this time.
+Open Issues :  Not available at this time.
