@@ -32,6 +32,8 @@ Estimating the real-world location of a user on map through GPS.
 **Body Location
 Patients can upload at least front and back body-location photos which copy of paper-doll-cut-out like images, so they may indicate where photo records were taken on their body.
 
+**Transfer Code
+User can use same profile on a new device through an unique transfer code for each account.
 
 **License
 Using the Apache 2.0 license.
