@@ -26,7 +26,7 @@ Medical problem records are recordings of a patient medical problem. Records hav
 **Photo
 Recording the visual states of patients’ problem. 
 
-**Geolocation
+**Geo-location
 Estimating the real-world location of a user on map through GPS.
 
 **Body Location
