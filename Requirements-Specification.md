@@ -559,7 +559,7 @@ Notes : the app keeps checking for the time to notify and notify's and then upda
 Open Issues : Not Sure how to cancel the notification.  
 
 ***
-Use Case Name : Transfer
+Use Case Name : Transfer Account
 
 Use Case ID : 17
 ***
