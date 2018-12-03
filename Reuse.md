@@ -24,3 +24,7 @@ License: Apache License 2.0
 Author Serchinastico, CarlosMChica, ... many more. com.karumi:dexter:5.0.0
 used to get permission for using camera and accessing galley
 License: Apache License 2.0
+
+Author google, com.google.android.gms:play-services:9.8.0
+used to do map
+License: open source
